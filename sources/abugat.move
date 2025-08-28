@@ -1,15 +1,8 @@
-/*
-/// Module: cicek_nft
-module cicek_nft::cicek_nft;
-*/
-
-// For Move coding conventions, see
-// https://docs.sui.io/concepts/sui-move-concepts/conventions
 
 
 //module paket_isim::modul_isim;
 
-module cicek_nft::cicek_nft;
+module abugat::abugat;
 
 use std::string::String;
 
